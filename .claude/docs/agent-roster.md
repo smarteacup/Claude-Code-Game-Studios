@@ -60,6 +60,7 @@ domain lead) should delegate to specialists.
 | `unreal-specialist` | Unreal Engine 5 | Sonnet | Blueprint vs C++, GAS overview, UE subsystems, Unreal optimization |
 | `unity-specialist` | Unity | Sonnet | MonoBehaviour vs DOTS, Addressables, URP/HDRP, Unity optimization |
 | `godot-specialist` | Godot 4 | Sonnet | GDScript patterns, node/scene architecture, signals, Godot optimization |
+| `phaser-specialist` | Phaser 3 | Sonnet | EventBus/GameState/Constants, scene lifecycle, mobile-first, Spectacle events |
 
 ### Unreal Engine Sub-Specialists
 
@@ -86,3 +87,12 @@ domain lead) should delegate to specialists.
 | `godot-gdscript-specialist` | GDScript | Sonnet | Static typing, design patterns, signals, coroutines, GDScript performance |
 | `godot-shader-specialist` | Shaders/Rendering | Sonnet | Godot shading language, visual shaders, particles, post-processing |
 | `godot-gdextension-specialist` | GDExtension | Sonnet | C++/Rust bindings, native performance, custom nodes, build systems |
+
+### Phaser Sub-Specialists
+
+| Agent | Subsystem | Model | When to Use |
+| ---- | ---- | ---- | ---- |
+| `phaser-specialist` | Phaser Core | Sonnet | EventBus/GameState/Constants architecture, scene lifecycle, mobile-first design, Spectacle events |
+| `phaser-typescript-specialist` | TypeScript | Sonnet | Type patterns, interfaces, generics, strict mode, event typing |
+| `phaser-physics-specialist` | Physics | Sonnet | Arcade vs Matter.js, collision detection, object pooling, body types |
+| `phaser-rendering-specialist` | Rendering | Sonnet | WebGL optimization, texture atlases, batch rendering, responsive canvas |
